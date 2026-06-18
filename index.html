@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derric Charles - Web Developer Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #bbb;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 1rem 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #4CAF50;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .hero {
+            background-color: #fff;
+            padding: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 0.75rem 2rem;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #45a049;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .project-card {
+            background-color: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .project-card h3 {
+            color: #4CAF50;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-card p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .project-card a {
+            color: #4CAF50;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .project-card a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Derric Charles</h1>
+        <p>Web Developer | Building Beautiful & Functional Websites</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="assets.html">Assets</a>
+        <a href="movie-ranking.html">Movie Ranking</a>
+        <a href="birthday-invite.html">Birthday Invite</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h2>Welcome to My Portfolio</h2>
+            <p>Hello! I'm Derric Charles, a passionate web developer aged 25 years old. I am dedicated to creating beautiful and functional websites that deliver exceptional user experiences. Explore my work and get to know more about me.</p>
+            <a href="about.html" class="cta-button">Learn More About Me</a>
+        </section>
+
+        <section>
+            <h2 style="text-align: center; margin-bottom: 2rem; color: #333;">Featured Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>Movie Ranking</h3>
+                    <p>Explore my personal movie rankings and find out which films I believe are the best.</p>
+                    <a href="movie-ranking.html">View →</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Birthday Invite</h3>
+                    <p>Check out a special birthday invitation project that showcases creative web design.</p>
+                    <a href="birthday-invite.html">View →</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>My Assets</h3>
+                    <p>Browse through my collection of web development assets and resources.</p>
+                    <a href="assets.html">View →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Derric Charles. All rights reserved.</p>
+        <p>
+            <a href="https://www.linkedin.com" style="color: #4CAF50; text-decoration: none;">LinkedIn</a> | 
+            <a href="https://github.com" style="color: #4CAF50; text-decoration: none;">GitHub</a> | 
+            <a href="mailto:derricrogo@gmail.com" style="color: #4CAF50; text-decoration: none;">Email</a>
+        </p>
+    </footer>
+</body>
+</html>
